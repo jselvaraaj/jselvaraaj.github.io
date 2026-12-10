@@ -9,7 +9,10 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "software-released-jaxinformarl-a-jax-implementation-of-informarl",
+  },{id: "news-named-an-mit-presidential-fellow-as-a-lemelson-engineering-opportunity-fellow-2027",
+          title: 'Named an MIT Presidential Fellow as a Lemelson Engineering Opportunity Fellow (2027).',
+          description: "",
+          section: "News",},{id: "software-released-jaxinformarl-a-jax-implementation-of-informarl",
           title: 'Released JaxInforMARL, a JAX implementation of InforMARL.',
           description: "",
           section: "Software",},{id: "software-released-jaxvmas-a-jax-implementation-of-vmas-with-football-and-mpe-environments",
