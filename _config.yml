@@ -178,6 +178,7 @@ exclude:
   - package.json
   - package-lock.json
   - purgecss.config.js
+  - requirements.txt
   - vendor
 keep_files:
   - CNAME
@@ -611,10 +612,6 @@ third_party_libraries:
 # -----------------------------------------------------------------------------
 # Get external JSON data
 # -----------------------------------------------------------------------------
-
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
 
 jsonresume:
   - basics
