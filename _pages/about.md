@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a grad student in the [DINaMo group](https://dinamo.mit.edu/) at MIT [AeroAstro](https://aeroastro.mit.edu/) advised by [Prof. Hamsa Balakrishnan](https://www.mit.edu/~hamsa/). I want to make a swarm of independent robots cooperate, using ideas from game theory, control and learning.
+I am a grad student in the [DINaMo group](https://dinamo.mit.edu/) at MIT [AeroAstro](https://aeroastro.mit.edu/) advised by [Prof. Hamsa Balakrishnan](https://www.mit.edu/~hamsa/). I want to make a swarm of independent robots cooperate, using ideas from game theory, control and learning. I am supported by an MIT Presidential Fellowship as a Lemelson Engineering Opportunity Fellow.
 
 ---
 
