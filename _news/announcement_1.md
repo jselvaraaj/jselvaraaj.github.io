@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Named an MIT Presidential Fellow as a [Lemelson Engineering Opportunity Fellow](https://www.lemelson.org/our-story/) (2027).
+Named an MIT Presidential Fellow as a [Lemelson Engineering Opportunity Fellow](https://web.mit.edu/provost/presfellow/funding/#lemelson) (2027).
